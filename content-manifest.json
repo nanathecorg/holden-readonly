@@ -1,0 +1,260 @@
+[
+  {
+    "path": "README.md",
+    "title": "README",
+    "section": "Root",
+    "priority": 0
+  },
+  {
+    "path": "Canvas/index.md",
+    "title": "Canvas",
+    "section": "Canvas",
+    "priority": 1
+  },
+  {
+    "path": "Calendar/index.md",
+    "title": "Calendar",
+    "section": "Calendar",
+    "priority": 2
+  },
+  {
+    "path": "Calendar/2026-03.md",
+    "title": "2026-03",
+    "section": "Calendar",
+    "priority": 999
+  },
+  {
+    "path": "Calendar/README.md",
+    "title": "README",
+    "section": "Calendar",
+    "priority": 999
+  },
+  {
+    "path": "Calendar/whereabouts.md",
+    "title": "whereabouts",
+    "section": "Calendar",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Business/Job_Xenomorph/tasks.md",
+    "title": "tasks",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Business/Openclaw/Assistant/tasks.md",
+    "title": "tasks",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Business/Openclaw/Central Management/tasks.md",
+    "title": "tasks",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Business/Openclaw/Pretty Product/tasks.md",
+    "title": "tasks",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Business/Openclaw/README.md",
+    "title": "README",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Business/Openclaw/index.md",
+    "title": "Canvas/Business/Openclaw",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Business/Openclaw/tasks.md",
+    "title": "tasks",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Business/index.md",
+    "title": "Canvas/Business",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Career/index.md",
+    "title": "Canvas/Career",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Film/index.md",
+    "title": "Canvas/Film",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Finance/index.md",
+    "title": "Canvas/Finance",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Life/Errands/tasks.md",
+    "title": "tasks",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Life/Living/Driving/tasks.md",
+    "title": "tasks",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Life/Living/Household/tasks.md",
+    "title": "tasks",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Life/index.md",
+    "title": "Canvas/Life",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Personal/Fitness/Athleticism/goals.md",
+    "title": "goals",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Personal/Fitness/Athleticism/index.md",
+    "title": "Canvas/Personal/Fitness/Athleticism",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Personal/Fitness/Athleticism/rules.md",
+    "title": "rules",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Personal/Fitness/Athleticism/tasks.md",
+    "title": "tasks",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Personal/Fitness/Lifting/goals.md",
+    "title": "goals",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Personal/Fitness/Lifting/index.md",
+    "title": "Canvas/Personal/Fitness/Lifting",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Personal/Fitness/Lifting/tasks.md",
+    "title": "tasks",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Personal/Health/Base/goals.md",
+    "title": "goals",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Personal/Health/Base/index.md",
+    "title": "Canvas/Personal/Health/Base",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Personal/Health/Base/tasks.md",
+    "title": "tasks",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/Personal/index.md",
+    "title": "Canvas/Personal",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/_System/link-registry.md",
+    "title": "link-registry",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/dashboard.md",
+    "title": "dashboard",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/goals.md",
+    "title": "goals",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/schedule.md",
+    "title": "schedule",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Canvas/tasks.md",
+    "title": "tasks",
+    "section": "Canvas",
+    "priority": 999
+  },
+  {
+    "path": "Database/History/2026-03-16.md",
+    "title": "2026-03-16",
+    "section": "Database",
+    "priority": 999
+  },
+  {
+    "path": "Database/History/back-day-2026-03-18.md",
+    "title": "back-day-2026-03-18",
+    "section": "Database",
+    "priority": 999
+  },
+  {
+    "path": "Database/History/chest-day-2026-03-16.md",
+    "title": "chest-day-2026-03-16",
+    "section": "Database",
+    "priority": 999
+  },
+  {
+    "path": "Database/History/health-base-history.md",
+    "title": "health-base-history",
+    "section": "Database",
+    "priority": 999
+  },
+  {
+    "path": "Database/Workout Plan/README.md",
+    "title": "README",
+    "section": "Database",
+    "priority": 999
+  },
+  {
+    "path": "Database/index.md",
+    "title": "Database",
+    "section": "Database",
+    "priority": 999
+  }
+]

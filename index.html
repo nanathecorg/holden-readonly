@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Holden — Read Only</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="eyebrow">Read only</div>
+        <h1>Holden</h1>
+        <p class="muted">A static web view of the workspace.</p>
+      </div>
+      <input id="search" type="search" placeholder="Search files..." />
+      <nav id="nav"></nav>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div id="crumb" class="crumb"></div>
+          <h2 id="title">Loading…</h2>
+        </div>
+      </header>
+      <article id="content" class="content"></article>
+    </main>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>

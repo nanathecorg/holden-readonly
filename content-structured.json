@@ -1,0 +1,1761 @@
+[
+  {
+    "path": "README.md",
+    "section": "Root",
+    "title": "Holden Workspace",
+    "sections": [
+      {
+        "title": "Components",
+        "content": [
+          "",
+          "- `Canvas/` \u2014 central terminal for planning, dashboard, goals, tasks, and schedule",
+          "- `Database/` \u2014 source-of-truth data, logs, sheets, history, plans",
+          "- `Calendar/` \u2014 scheduled events",
+          ""
+        ]
+      },
+      {
+        "title": "Design Rule",
+        "content": [
+          "",
+          "Everything should be internally connected with pointers, links, or paths.",
+          "",
+          "- Calendar events should point to the corresponding Canvas task.",
+          "- Canvas tasks may point to supporting Database records.",
+          "- Files may live under program, section, or subsection as needed.",
+          ""
+        ]
+      },
+      {
+        "title": "Entry Points",
+        "content": [
+          "",
+          "- Canvas hub: `Canvas/index.md`",
+          "- Database hub: `Database/index.md`",
+          "- Calendar hub: `Calendar/index.md`"
+        ]
+      }
+    ],
+    "raw": "# Holden Workspace\n\nThis folder realizes the personal all-in-one workspace described in `../your personal assistant.md`.\n\n## Components\n\n- `Canvas/` \u2014 central terminal for planning, dashboard, goals, tasks, and schedule\n- `Database/` \u2014 source-of-truth data, logs, sheets, history, plans\n- `Calendar/` \u2014 scheduled events\n\n## Design Rule\n\nEverything should be internally connected with pointers, links, or paths.\n\n- Calendar events should point to the corresponding Canvas task.\n- Canvas tasks may point to supporting Database records.\n- Files may live under program, section, or subsection as needed.\n\n## Entry Points\n\n- Canvas hub: `Canvas/index.md`\n- Database hub: `Database/index.md`\n- Calendar hub: `Calendar/index.md`\n"
+  },
+  {
+    "path": "Canvas/index.md",
+    "section": "Canvas",
+    "title": "Canvas",
+    "sections": [
+      {
+        "title": "Core Views",
+        "content": [
+          "",
+          "- Dashboard: `dashboard.md`",
+          "- Goals: `goals.md`",
+          "- Tasks: `tasks.md`",
+          "- Schedule: `schedule.md`",
+          "- Link registry: `_System/link-registry.md`",
+          ""
+        ]
+      },
+      {
+        "title": "Programs",
+        "content": [
+          "",
+          "- Life \u2192 `Life/`",
+          "- Personal \u2192 `Personal/`",
+          "- Career \u2192 `Career/`",
+          "- Business \u2192 `Business/`",
+          "- Finance \u2192 `Finance/`",
+          "- Film \u2192 `Film/`",
+          ""
+        ]
+      },
+      {
+        "title": "Notes",
+        "content": [
+          "",
+          "- Programs are the largest units.",
+          "- Sections break programs down.",
+          "- Subsections break sections down further.",
+          "- Files can live under program, section, or subsection.",
+          "- Use links or explicit paths between Canvas, Database, and Calendar."
+        ]
+      }
+    ],
+    "raw": "# Canvas\n\nCanvas is the central terminal.\n\n## Core Views\n\n- Dashboard: `dashboard.md`\n- Goals: `goals.md`\n- Tasks: `tasks.md`\n- Schedule: `schedule.md`\n- Link registry: `_System/link-registry.md`\n\n## Programs\n\n- Life \u2192 `Life/`\n- Personal \u2192 `Personal/`\n- Career \u2192 `Career/`\n- Business \u2192 `Business/`\n- Finance \u2192 `Finance/`\n- Film \u2192 `Film/`\n\n## Notes\n\n- Programs are the largest units.\n- Sections break programs down.\n- Subsections break sections down further.\n- Files can live under program, section, or subsection.\n- Use links or explicit paths between Canvas, Database, and Calendar.\n"
+  },
+  {
+    "path": "Calendar/index.md",
+    "section": "Calendar",
+    "title": "Calendar",
+    "sections": [
+      {
+        "title": "Event Model",
+        "content": [
+          "",
+          "Events may occur:",
+          "- at a specific time",
+          "- during a time range",
+          "",
+          "Examples:",
+          "- Wake up at 7:30 am",
+          "- Meeting from 9:00 am to 9:30 am",
+          ""
+        ]
+      },
+      {
+        "title": "Linking Rule",
+        "content": [
+          "",
+          "Most calendar events should point to a corresponding Canvas task.",
+          ""
+        ]
+      },
+      {
+        "title": "Standalone Event Rule",
+        "content": [
+          "",
+          "If Holden adds a calendar event without specifying the corresponding Canvas task, do not panic.",
+          "Possible interpretations:",
+          "- it is a temporary event",
+          "- Holden has not decided how to represent it in Canvas yet",
+          "- it may not need a Canvas task at all",
+          "",
+          "Allowed handling:",
+          "- leave it as a standalone calendar event",
+          "- add a placeholder canvas link of `none yet`",
+          "- optionally suggest a likely Canvas home if the meaning is clear enough"
+        ]
+      }
+    ],
+    "raw": "# Calendar\n\nCalendar contains scheduled events.\n\n## Event Model\n\nEvents may occur:\n- at a specific time\n- during a time range\n\nExamples:\n- Wake up at 7:30 am\n- Meeting from 9:00 am to 9:30 am\n\n## Linking Rule\n\nMost calendar events should point to a corresponding Canvas task.\n\n## Standalone Event Rule\n\nIf Holden adds a calendar event without specifying the corresponding Canvas task, do not panic.\nPossible interpretations:\n- it is a temporary event\n- Holden has not decided how to represent it in Canvas yet\n- it may not need a Canvas task at all\n\nAllowed handling:\n- leave it as a standalone calendar event\n- add a placeholder canvas link of `none yet`\n- optionally suggest a likely Canvas home if the meaning is clear enough\n"
+  },
+  {
+    "path": "Calendar/2026-03.md",
+    "section": "Calendar",
+    "title": "Calendar \u2014 2026-03",
+    "sections": [
+      {
+        "title": "2026-03-16 (Monday)",
+        "content": [
+          "",
+          "### Python documentation",
+          "- type: Calendar Event",
+          "- date: 2026-03-16",
+          "- time: 9:00 am\u20139:30 am",
+          "- location: none",
+          "- canvas link: `../Canvas/Business/Job_Xenomorph/tasks.md#python-documentation`",
+          "- note: linked to Job_Xenomorph as an Individual Task",
+          "",
+          "### Prepare written task",
+          "- type: Calendar Event",
+          "- date: 2026-03-16",
+          "- time: 1:00 pm\u20132:00 pm",
+          "- location: none",
+          "- canvas link: `../Canvas/Life/Living/Driving/tasks.md#prepare-written-task`",
+          "- note: linked to Driving as an Individual Task under Lerner Permit",
+          "",
+          "### Chest Day",
+          "- type: Calendar Event",
+          "- date: 2026-03-16",
+          "- time: 3:00 pm\u20134:00 pm",
+          "- location: none",
+          "- canvas link: `../Canvas/Personal/Fitness/Lifting/tasks.md#chest-day`",
+          "- note: linked to Lifting as the weekly Chest Day workout block",
+          "",
+          "### Website building",
+          "- type: Calendar Event",
+          "- date: 2026-03-16",
+          "- time: 7:00 pm\u20138:00 pm",
+          "- location: none",
+          "- canvas link: `../Canvas/Business/Openclaw/tasks.md#website-building`",
+          "- note: linked to Openclaw as an Individual Task under Pretty Product",
+          ""
+        ]
+      },
+      {
+        "title": "2026-03-17 (Tuesday)",
+        "content": [
+          "",
+          "### Get deposit checks at Citibank",
+          "- type: Calendar Event",
+          "- date: 2026-03-17",
+          "- time: TBD",
+          "- location: Citibank",
+          "- canvas link: `../Canvas/Life/Errands/tasks.md#get-deposit-checks-at-citibank`",
+          "- note: linked to Errands as an Individual Task; time not decided yet",
+          "",
+          "### Prepare written task",
+          "- type: Calendar Event",
+          "- date: 2026-03-17",
+          "- time: TBD",
+          "- location: none",
+          "- canvas link: `../Canvas/Life/Living/Driving/tasks.md#prepare-written-task-2026-03-17`",
+          "- note: linked to Driving as a repeated Individual Task for tomorrow; time not decided yet",
+          ""
+        ]
+      },
+      {
+        "title": "2026-03-18 (Wednesday)",
+        "content": [
+          "",
+          "### Back Day",
+          "- type: Calendar Event",
+          "- date: 2026-03-18",
+          "- time: TBD",
+          "- location: none",
+          "- canvas link: `../Canvas/Personal/Fitness/Lifting/tasks.md#back-day`",
+          "- note: linked to Lifting as the weekly Back Day workout block",
+          "",
+          "### Lease signing \u2014 new apartment",
+          "- type: Calendar Event",
+          "- date: 2026-03-18",
+          "- time: 6:00 pm\u20137:00 pm",
+          "- location: 694 10th Ave",
+          "- canvas link: `../Canvas/Life/Living/Household/tasks.md#lease-signing--new-apartment`",
+          "- note: linked to Household as an Individual Task",
+          ""
+        ]
+      },
+      {
+        "title": "2026-03-19 (Thursday)",
+        "content": [
+          "",
+          "### Boxing class",
+          "- type: Calendar Event",
+          "- date: 2026-03-19",
+          "- time: 6:00 pm\u20137:30 pm",
+          "- location: Life Time Barclays Center",
+          "- canvas link: `../Canvas/Personal/Fitness/Athleticism/tasks.md#boxing-class`",
+          "- note: fixed weekly Thursday event"
+        ]
+      }
+    ],
+    "raw": "# Calendar \u2014 2026-03\n\n## 2026-03-16 (Monday)\n\n### Python documentation\n- type: Calendar Event\n- date: 2026-03-16\n- time: 9:00 am\u20139:30 am\n- location: none\n- canvas link: `../Canvas/Business/Job_Xenomorph/tasks.md#python-documentation`\n- note: linked to Job_Xenomorph as an Individual Task\n\n### Prepare written task\n- type: Calendar Event\n- date: 2026-03-16\n- time: 1:00 pm\u20132:00 pm\n- location: none\n- canvas link: `../Canvas/Life/Living/Driving/tasks.md#prepare-written-task`\n- note: linked to Driving as an Individual Task under Lerner Permit\n\n### Chest Day\n- type: Calendar Event\n- date: 2026-03-16\n- time: 3:00 pm\u20134:00 pm\n- location: none\n- canvas link: `../Canvas/Personal/Fitness/Lifting/tasks.md#chest-day`\n- note: linked to Lifting as the weekly Chest Day workout block\n\n### Website building\n- type: Calendar Event\n- date: 2026-03-16\n- time: 7:00 pm\u20138:00 pm\n- location: none\n- canvas link: `../Canvas/Business/Openclaw/tasks.md#website-building`\n- note: linked to Openclaw as an Individual Task under Pretty Product\n\n## 2026-03-17 (Tuesday)\n\n### Get deposit checks at Citibank\n- type: Calendar Event\n- date: 2026-03-17\n- time: TBD\n- location: Citibank\n- canvas link: `../Canvas/Life/Errands/tasks.md#get-deposit-checks-at-citibank`\n- note: linked to Errands as an Individual Task; time not decided yet\n\n### Prepare written task\n- type: Calendar Event\n- date: 2026-03-17\n- time: TBD\n- location: none\n- canvas link: `../Canvas/Life/Living/Driving/tasks.md#prepare-written-task-2026-03-17`\n- note: linked to Driving as a repeated Individual Task for tomorrow; time not decided yet\n\n## 2026-03-18 (Wednesday)\n\n### Back Day\n- type: Calendar Event\n- date: 2026-03-18\n- time: TBD\n- location: none\n- canvas link: `../Canvas/Personal/Fitness/Lifting/tasks.md#back-day`\n- note: linked to Lifting as the weekly Back Day workout block\n\n### Lease signing \u2014 new apartment\n- type: Calendar Event\n- date: 2026-03-18\n- time: 6:00 pm\u20137:00 pm\n- location: 694 10th Ave\n- canvas link: `../Canvas/Life/Living/Household/tasks.md#lease-signing--new-apartment`\n- note: linked to Household as an Individual Task\n\n## 2026-03-19 (Thursday)\n\n### Boxing class\n- type: Calendar Event\n- date: 2026-03-19\n- time: 6:00 pm\u20137:30 pm\n- location: Life Time Barclays Center\n- canvas link: `../Canvas/Personal/Fitness/Athleticism/tasks.md#boxing-class`\n- note: fixed weekly Thursday event\n"
+  },
+  {
+    "path": "Calendar/README.md",
+    "section": "Calendar",
+    "title": "Calendar Notes",
+    "sections": [],
+    "raw": "# Calendar Notes\n\n- Standalone calendar events are allowed.\n- A calendar event does not always need an immediate Canvas task.\n- When the mapping is obvious, Lila may suggest where the corresponding Canvas task should live.\n- When it is not obvious, leave the event alone rather than forcing a bad structure.\n"
+  },
+  {
+    "path": "Calendar/whereabouts.md",
+    "section": "Calendar",
+    "title": "Whereabouts",
+    "sections": [
+      {
+        "title": "Address Registry",
+        "content": [
+          "",
+          "- **Home**: 847 46th St, Brooklyn",
+          "- **Office: Rock**: Rockefeller Plaza",
+          "- **Gym: Barclays**: Life Time Barclays Center",
+          "- **Gym: Dumbo**: Life Time Dumbo",
+          "- **Gym: 23rd**: Life Time 23rd St",
+          "- **Gym: Penn1**: Life Time Penn 1",
+          "- **Gym: Sky**: Life Time Sky",
+          "- **Gym: Financial District**: Life Time Financial District",
+          ""
+        ]
+      },
+      {
+        "title": "Whereabouts by Date",
+        "content": [
+          "",
+          "### 2026-03-18",
+          "- Office: Rock",
+          "- Gym: Sky",
+          "",
+          "### 2026-03-17",
+          "- _not yet specified_",
+          "",
+          "### 2026-03-16",
+          "- _not yet specified_",
+          ""
+        ]
+      },
+      {
+        "title": "Notes",
+        "content": [
+          "",
+          "- Only show place names in UI, not addresses",
+          "- Whereabouts is a subset of the registry per day"
+        ]
+      }
+    ],
+    "raw": "# Whereabouts\n\nDaily refreshed list of main places where Holden spends time.\n\n## Address Registry\n\n- **Home**: 847 46th St, Brooklyn\n- **Office: Rock**: Rockefeller Plaza\n- **Gym: Barclays**: Life Time Barclays Center\n- **Gym: Dumbo**: Life Time Dumbo\n- **Gym: 23rd**: Life Time 23rd St\n- **Gym: Penn1**: Life Time Penn 1\n- **Gym: Sky**: Life Time Sky\n- **Gym: Financial District**: Life Time Financial District\n\n## Whereabouts by Date\n\n### 2026-03-18\n- Office: Rock\n- Gym: Sky\n\n### 2026-03-17\n- _not yet specified_\n\n### 2026-03-16\n- _not yet specified_\n\n## Notes\n\n- Only show place names in UI, not addresses\n- Whereabouts is a subset of the registry per day\n"
+  },
+  {
+    "path": "Canvas/Business/Job_Xenomorph/tasks.md",
+    "section": "Canvas",
+    "title": "Job_Xenomorph Tasks",
+    "sections": [
+      {
+        "title": "Individual Tasks",
+        "content": [
+          "",
+          "### Python documentation",
+          "- type: Individual Task",
+          "- content: python documentation",
+          "- deadline: 2026-03-16",
+          "- state: Done",
+          "- calendar link: `../../../Calendar/2026-03.md#python-documentation`",
+          "- notes: Scheduled today from 9:00 am to 9:30 am"
+        ]
+      }
+    ],
+    "raw": "# Job_Xenomorph Tasks\n\n## Individual Tasks\n\n### Python documentation\n- type: Individual Task\n- content: python documentation\n- deadline: 2026-03-16\n- state: Done\n- calendar link: `../../../Calendar/2026-03.md#python-documentation`\n- notes: Scheduled today from 9:00 am to 9:30 am\n"
+  },
+  {
+    "path": "Canvas/Business/Openclaw/Assistant/tasks.md",
+    "section": "Canvas",
+    "title": "Openclaw / Assistant Tasks",
+    "sections": [
+      {
+        "title": "Individual Tasks",
+        "content": [
+          "",
+          "### Obsidian note set up",
+          "- type: Individual Task",
+          "- content: obsidian note set up",
+          "- deadline: 2026-03-16",
+          "- state: Undone"
+        ]
+      }
+    ],
+    "raw": "# Openclaw / Assistant Tasks\n\n## Individual Tasks\n\n### Obsidian note set up\n- type: Individual Task\n- content: obsidian note set up\n- deadline: 2026-03-16\n- state: Undone\n"
+  },
+  {
+    "path": "Canvas/Business/Openclaw/Central Management/tasks.md",
+    "section": "Canvas",
+    "title": "Openclaw / Central Management Tasks",
+    "sections": [
+      {
+        "title": "Individual Tasks",
+        "content": [
+          "",
+          "### Set up Nana CEO",
+          "- type: Individual Task",
+          "- content: Set up Nana CEO",
+          "- deadline: 2026-03-22",
+          "- state: Undone"
+        ]
+      }
+    ],
+    "raw": "# Openclaw / Central Management Tasks\n\n## Individual Tasks\n\n### Set up Nana CEO\n- type: Individual Task\n- content: Set up Nana CEO\n- deadline: 2026-03-22\n- state: Undone\n"
+  },
+  {
+    "path": "Canvas/Business/Openclaw/Pretty Product/tasks.md",
+    "section": "Canvas",
+    "title": "Openclaw / Pretty Product Tasks",
+    "sections": [
+      {
+        "title": "Individual Tasks",
+        "content": [
+          "",
+          "### Website building",
+          "- type: Individual Task",
+          "- content: website building",
+          "- deadline: 2026-03-16",
+          "- state: Done",
+          "- calendar link: `../../../../Calendar/2026-03.md#website-building`",
+          "- notes: Scheduled today from 7:00 pm to 8:00 pm",
+          "",
+          "### Personal assistant UI",
+          "- type: Individual Task",
+          "- content: personal assistant UI",
+          "- deadline: 2026-03-22",
+          "- state: Undone"
+        ]
+      }
+    ],
+    "raw": "# Openclaw / Pretty Product Tasks\n\n## Individual Tasks\n\n### Website building\n- type: Individual Task\n- content: website building\n- deadline: 2026-03-16\n- state: Done\n- calendar link: `../../../../Calendar/2026-03.md#website-building`\n- notes: Scheduled today from 7:00 pm to 8:00 pm\n\n### Personal assistant UI\n- type: Individual Task\n- content: personal assistant UI\n- deadline: 2026-03-22\n- state: Undone\n"
+  },
+  {
+    "path": "Canvas/Business/Openclaw/README.md",
+    "section": "Canvas",
+    "title": "Openclaw Notes",
+    "sections": [],
+    "raw": "# Openclaw Notes\n\nSubsections can exist under Openclaw, but not every task must live in a subsection.\nRoot-level Openclaw tasks are also allowed when that is the clearest fit.\n"
+  },
+  {
+    "path": "Canvas/Business/Openclaw/index.md",
+    "section": "Canvas",
+    "title": "Openclaw",
+    "sections": [
+      {
+        "title": "Subsections",
+        "content": [
+          "",
+          "- Assistant",
+          "- Pretty Product",
+          "- Central Management",
+          ""
+        ]
+      },
+      {
+        "title": "Pointers",
+        "content": [
+          "",
+          "- Assistant tasks: `Assistant/tasks.md`",
+          "- Pretty Product tasks: `Pretty Product/tasks.md`",
+          "- Central Management tasks: `Central Management/tasks.md`"
+        ]
+      }
+    ],
+    "raw": "# Openclaw\n\n## Subsections\n\n- Assistant\n- Pretty Product\n- Central Management\n\n## Pointers\n\n- Assistant tasks: `Assistant/tasks.md`\n- Pretty Product tasks: `Pretty Product/tasks.md`\n- Central Management tasks: `Central Management/tasks.md`\n"
+  },
+  {
+    "path": "Canvas/Business/Openclaw/tasks.md",
+    "section": "Canvas",
+    "title": "Openclaw Tasks",
+    "sections": [
+      {
+        "title": "Big Tasks",
+        "content": [
+          "",
+          "### Full Automation",
+          "- type: Big Task",
+          "- content: Full Automation",
+          "- deadline: NA",
+          "- state: NA",
+          "- subtasks:",
+          "  - `#kick-off-initial-automation`",
+          ""
+        ]
+      },
+      {
+        "title": "Individual Tasks",
+        "content": [
+          "",
+          "### Skills set up",
+          "- type: Individual Task",
+          "- content: skills set up",
+          "- deadline: 2026-03-17",
+          "- state: Undone",
+          "",
+          "### Research assistant set up",
+          "- type: Individual Task",
+          "- content: research assistant set up",
+          "- deadline: 2026-03-17",
+          "- state: Undone",
+          "",
+          "### Kick off initial automation",
+          "- type: Individual Task",
+          "- content: kick off initial automation",
+          "- parent task: `#full-automation`",
+          "- deadline: 2026-03-29",
+          "- state: Undone"
+        ]
+      }
+    ],
+    "raw": "# Openclaw Tasks\n\n## Big Tasks\n\n### Full Automation\n- type: Big Task\n- content: Full Automation\n- deadline: NA\n- state: NA\n- subtasks:\n  - `#kick-off-initial-automation`\n\n## Individual Tasks\n\n### Skills set up\n- type: Individual Task\n- content: skills set up\n- deadline: 2026-03-17\n- state: Undone\n\n### Research assistant set up\n- type: Individual Task\n- content: research assistant set up\n- deadline: 2026-03-17\n- state: Undone\n\n### Kick off initial automation\n- type: Individual Task\n- content: kick off initial automation\n- parent task: `#full-automation`\n- deadline: 2026-03-29\n- state: Undone\n"
+  },
+  {
+    "path": "Canvas/Business/index.md",
+    "section": "Canvas",
+    "title": "Business",
+    "sections": [
+      {
+        "title": "Sections",
+        "content": [
+          "",
+          "- Openclaw",
+          "- Job_Xenomorph"
+        ]
+      }
+    ],
+    "raw": "# Business\n\n## Sections\n\n- Openclaw\n- Job_Xenomorph\n"
+  },
+  {
+    "path": "Canvas/Career/index.md",
+    "section": "Canvas",
+    "title": "Career",
+    "sections": [
+      {
+        "title": "Sections",
+        "content": [
+          "",
+          "- Quant",
+          "- Agentic AI"
+        ]
+      }
+    ],
+    "raw": "# Career\n\n## Sections\n\n- Quant\n- Agentic AI\n"
+  },
+  {
+    "path": "Canvas/Film/index.md",
+    "section": "Canvas",
+    "title": "Film",
+    "sections": [
+      {
+        "title": "Sections",
+        "content": [
+          "",
+          "- Films",
+          "- Ideas"
+        ]
+      }
+    ],
+    "raw": "# Film\n\n## Sections\n\n- Films\n- Ideas\n"
+  },
+  {
+    "path": "Canvas/Finance/index.md",
+    "section": "Canvas",
+    "title": "Finance",
+    "sections": [
+      {
+        "title": "Sections",
+        "content": [
+          "",
+          "- Income",
+          "- Budget",
+          "- Expense",
+          "- Investment"
+        ]
+      }
+    ],
+    "raw": "# Finance\n\n## Sections\n\n- Income\n- Budget\n- Expense\n- Investment\n"
+  },
+  {
+    "path": "Canvas/Life/Errands/tasks.md",
+    "section": "Canvas",
+    "title": "Errands Tasks",
+    "sections": [
+      {
+        "title": "Individual Tasks",
+        "content": [
+          "",
+          "### Get deposit checks at Citibank",
+          "- type: Individual Task",
+          "- content: get deposit checks at Citibank",
+          "- deadline: 2026-03-17",
+          "- state: Done",
+          "- calendar link: `../../../Calendar/2026-03.md#get-deposit-checks-at-citibank`",
+          "- notes: Scheduled for tomorrow, time TBD"
+        ]
+      }
+    ],
+    "raw": "# Errands Tasks\n\n## Individual Tasks\n\n### Get deposit checks at Citibank\n- type: Individual Task\n- content: get deposit checks at Citibank\n- deadline: 2026-03-17\n- state: Done\n- calendar link: `../../../Calendar/2026-03.md#get-deposit-checks-at-citibank`\n- notes: Scheduled for tomorrow, time TBD\n"
+  },
+  {
+    "path": "Canvas/Life/Living/Driving/tasks.md",
+    "section": "Canvas",
+    "title": "Driving Tasks",
+    "sections": [
+      {
+        "title": "Big Tasks",
+        "content": [
+          "",
+          "### Get Driver\u2019s License",
+          "- type: Big Task",
+          "- content: Get Driver\u2019s License",
+          "- deadline: NA",
+          "- state: NA",
+          "- subtasks:",
+          "  - `#learner-permit`",
+          "",
+          "### Lerner Permit",
+          "- type: Big Task",
+          "- content: Lerner Permit",
+          "- parent task: `#get-drivers-license`",
+          "- deadline: NA",
+          "- state: NA",
+          "- subtasks:",
+          "  - `#prepare-written-task`",
+          ""
+        ]
+      },
+      {
+        "title": "Individual Tasks",
+        "content": [
+          "",
+          "### Prepare written task",
+          "- type: Individual Task",
+          "- content: prepare written task",
+          "- parent task: `#lerner-permit`",
+          "- deadline: 2026-03-16",
+          "- state: Done",
+          "- calendar link: `../../../../Calendar/2026-03.md#prepare-written-task`",
+          "- notes: Scheduled today from 1:00 pm to 2:00 pm",
+          "",
+          "### Make reservation for permit test",
+          "- type: Individual Task",
+          "- content: make reservation for permit test",
+          "- parent task: `#lerner-permit`",
+          "- deadline: 2026-03-16",
+          "- state: Done",
+          "",
+          "### Prepare written task (2026-03-17)",
+          "- type: Individual Task",
+          "- content: prepare written task",
+          "- parent task: `#lerner-permit`",
+          "- deadline: 2026-03-17",
+          "- state: Undone",
+          "- calendar link: `../../../../Calendar/2026-03.md#prepare-written-task-2026-03-17`",
+          "- notes: Scheduled for tomorrow, time TBD"
+        ]
+      }
+    ],
+    "raw": "# Driving Tasks\n\n## Big Tasks\n\n### Get Driver\u2019s License\n- type: Big Task\n- content: Get Driver\u2019s License\n- deadline: NA\n- state: NA\n- subtasks:\n  - `#learner-permit`\n\n### Lerner Permit\n- type: Big Task\n- content: Lerner Permit\n- parent task: `#get-drivers-license`\n- deadline: NA\n- state: NA\n- subtasks:\n  - `#prepare-written-task`\n\n## Individual Tasks\n\n### Prepare written task\n- type: Individual Task\n- content: prepare written task\n- parent task: `#lerner-permit`\n- deadline: 2026-03-16\n- state: Done\n- calendar link: `../../../../Calendar/2026-03.md#prepare-written-task`\n- notes: Scheduled today from 1:00 pm to 2:00 pm\n\n### Make reservation for permit test\n- type: Individual Task\n- content: make reservation for permit test\n- parent task: `#lerner-permit`\n- deadline: 2026-03-16\n- state: Done\n\n### Prepare written task (2026-03-17)\n- type: Individual Task\n- content: prepare written task\n- parent task: `#lerner-permit`\n- deadline: 2026-03-17\n- state: Undone\n- calendar link: `../../../../Calendar/2026-03.md#prepare-written-task-2026-03-17`\n- notes: Scheduled for tomorrow, time TBD\n"
+  },
+  {
+    "path": "Canvas/Life/Living/Household/tasks.md",
+    "section": "Canvas",
+    "title": "Household Tasks",
+    "sections": [
+      {
+        "title": "Big Tasks",
+        "content": [
+          "",
+          "### Moving to Manhattan",
+          "- type: Big Task",
+          "- content: Moving to Manhattan",
+          "- deadline: NA",
+          "- state: NA",
+          "- subtasks:",
+          "  - `#packing-up-old-place-1`",
+          ""
+        ]
+      },
+      {
+        "title": "Individual Tasks",
+        "content": [
+          "",
+          "### Lease signing \u2014 new apartment",
+          "- type: Individual Task",
+          "- content: Lease signing for new apartment",
+          "- deadline: 2026-03-18 7:00 pm",
+          "- state: Done",
+          "- location: 694 10th Ave",
+          "- calendar link: `../../../../Calendar/2026-03.md#lease-signing--new-apartment`",
+          "- notes: Scheduled for Wednesday, 2026-03-18 from 6:00 pm to 7:00 pm",
+          "",
+          "### Packing up old place 1",
+          "- type: Individual Task",
+          "- content: packing up old place 1",
+          "- parent task: `#moving-to-manhattan`",
+          "- deadline: 2026-03-22",
+          "- state: Done",
+          "",
+          "### Clean up the room",
+          "- type: Individual Task",
+          "- content: clean up the room",
+          "- parent task: `#moving-to-manhattan`",
+          "- deadline: 2026-03-22",
+          "- state: In Progress"
+        ]
+      }
+    ],
+    "raw": "# Household Tasks\n\n## Big Tasks\n\n### Moving to Manhattan\n- type: Big Task\n- content: Moving to Manhattan\n- deadline: NA\n- state: NA\n- subtasks:\n  - `#packing-up-old-place-1`\n\n## Individual Tasks\n\n### Lease signing \u2014 new apartment\n- type: Individual Task\n- content: Lease signing for new apartment\n- deadline: 2026-03-18 7:00 pm\n- state: Done\n- location: 694 10th Ave\n- calendar link: `../../../../Calendar/2026-03.md#lease-signing--new-apartment`\n- notes: Scheduled for Wednesday, 2026-03-18 from 6:00 pm to 7:00 pm\n\n### Packing up old place 1\n- type: Individual Task\n- content: packing up old place 1\n- parent task: `#moving-to-manhattan`\n- deadline: 2026-03-22\n- state: Done\n\n### Clean up the room\n- type: Individual Task\n- content: clean up the room\n- parent task: `#moving-to-manhattan`\n- deadline: 2026-03-22\n- state: In Progress\n"
+  },
+  {
+    "path": "Canvas/Life/index.md",
+    "section": "Canvas",
+    "title": "Life",
+    "sections": [
+      {
+        "title": "Sections",
+        "content": [
+          "",
+          "- Errands",
+          "- Living",
+          "- Outfit",
+          "- Legal",
+          "- Social"
+        ]
+      }
+    ],
+    "raw": "# Life\n\n## Sections\n\n- Errands\n- Living\n- Outfit\n- Legal\n- Social\n"
+  },
+  {
+    "path": "Canvas/Personal/Fitness/Athleticism/goals.md",
+    "section": "Canvas",
+    "title": "Athleticism Goals",
+    "sections": [],
+    "raw": "# Athleticism Goals\n\n_No active goals here right now._\n"
+  },
+  {
+    "path": "Canvas/Personal/Fitness/Athleticism/index.md",
+    "section": "Canvas",
+    "title": "Athleticism",
+    "sections": [
+      {
+        "title": "Pointers",
+        "content": [
+          "",
+          "- Tasks: `tasks.md`",
+          "- Goals: `goals.md`",
+          "- Rules: `rules.md`",
+          ""
+        ]
+      },
+      {
+        "title": "Focus Areas",
+        "content": [
+          "",
+          "- Core",
+          "- Ab workout",
+          "- Fighting",
+          "- Boxing class"
+        ]
+      }
+    ],
+    "raw": "# Athleticism\n\n## Pointers\n\n- Tasks: `tasks.md`\n- Goals: `goals.md`\n- Rules: `rules.md`\n\n## Focus Areas\n\n- Core\n- Ab workout\n- Fighting\n- Boxing class\n"
+  },
+  {
+    "path": "Canvas/Personal/Fitness/Athleticism/rules.md",
+    "section": "Canvas",
+    "title": "Athleticism Rules",
+    "sections": [
+      {
+        "title": "Ab workout weekly recording rule",
+        "content": [
+          "",
+          "`Ab workout` is tracked as a weekly outcome-style progressive task.",
+          "",
+          "- Target: 2 or more ab workouts per week",
+          "- If the week succeeds (2+ workouts), create that week's task record and mark it `Done`",
+          "- If the week fails (0 or 1 workout), create that week's task record and mark it `Missing`",
+          "- For failed weeks, the exact date chosen for the record does not matter",
+          "- The point of the task record is to reflect the weekly result, not to pre-schedule a fixed session day"
+        ]
+      }
+    ],
+    "raw": "# Athleticism Rules\n\n## Ab workout weekly recording rule\n\n`Ab workout` is tracked as a weekly outcome-style progressive task.\n\n- Target: 2 or more ab workouts per week\n- If the week succeeds (2+ workouts), create that week's task record and mark it `Done`\n- If the week fails (0 or 1 workout), create that week's task record and mark it `Missing`\n- For failed weeks, the exact date chosen for the record does not matter\n- The point of the task record is to reflect the weekly result, not to pre-schedule a fixed session day\n"
+  },
+  {
+    "path": "Canvas/Personal/Fitness/Athleticism/tasks.md",
+    "section": "Canvas",
+    "title": "Athleticism Tasks",
+    "sections": [
+      {
+        "title": "Big Tasks",
+        "content": [
+          "",
+          "### Core",
+          "- type: Big Task",
+          "- content: Core",
+          "- deadline: NA",
+          "- state: NA",
+          "- purpose: core training block",
+          "- subtasks:",
+          "  - `#ab-workout`",
+          "",
+          "### Fighting",
+          "- type: Big Task",
+          "- content: Fighting",
+          "- deadline: NA",
+          "- state: NA",
+          "- purpose: combat sports training block",
+          "- subtasks:",
+          "  - `#boxing-class`",
+          ""
+        ]
+      },
+      {
+        "title": "Progressive Tasks",
+        "content": [
+          "",
+          "### Ab workout",
+          "- type: Progressive Task",
+          "- content: Ab workout",
+          "- parent task: `#core`",
+          "- period: No fixed period",
+          "- repetition rule: target is 2 or more ab workouts per week",
+          "- completion window: Each week",
+          "- state model: weekly progressive accounting",
+          "- default state before a weekly record is created: NA",
+          "- success rule: if Holden did 2 or more ab workouts in a week, create that week's task record and mark it Done",
+          "- failure rule: if Holden did only 1 or 0 ab workouts by the end of the week, automatically create a weekly task record and mark it Missing",
+          "- date rule for failure record: pick any day in that week; exact day does not matter because the purpose is to show the weekly failure",
+          "- workflow:",
+          "  - exact session timing can be assigned flexibly during the week",
+          "  - actual workout details can be recorded in the database if needed",
+          "  - weekly records are outcome records, not necessarily pre-scheduled sessions",
+          ""
+        ]
+      },
+      {
+        "title": "Recurring Tasks",
+        "content": [
+          "",
+          "### Boxing class",
+          "- type: Recurrence Task",
+          "- content: Boxing class",
+          "- parent task: `#fighting`",
+          "- period: Weekly",
+          "- recurrence day: Thursday",
+          "- start date: 2026-03-19",
+          "- completion window: Each Thursday",
+          "- state model: simple recur",
+          "- state on creation: NA",
+          "- state when completion window opens: Undone",
+          "- state when marked complete: Done",
+          "- state when completion window closes incomplete: Missing",
+          "- calendar: fixed weekly event",
+          "- fixed time: 6:00 pm\u20137:30 pm",
+          "- location: Life Time Barclays Center"
+        ]
+      }
+    ],
+    "raw": "# Athleticism Tasks\n\n## Big Tasks\n\n### Core\n- type: Big Task\n- content: Core\n- deadline: NA\n- state: NA\n- purpose: core training block\n- subtasks:\n  - `#ab-workout`\n\n### Fighting\n- type: Big Task\n- content: Fighting\n- deadline: NA\n- state: NA\n- purpose: combat sports training block\n- subtasks:\n  - `#boxing-class`\n\n## Progressive Tasks\n\n### Ab workout\n- type: Progressive Task\n- content: Ab workout\n- parent task: `#core`\n- period: No fixed period\n- repetition rule: target is 2 or more ab workouts per week\n- completion window: Each week\n- state model: weekly progressive accounting\n- default state before a weekly record is created: NA\n- success rule: if Holden did 2 or more ab workouts in a week, create that week's task record and mark it Done\n- failure rule: if Holden did only 1 or 0 ab workouts by the end of the week, automatically create a weekly task record and mark it Missing\n- date rule for failure record: pick any day in that week; exact day does not matter because the purpose is to show the weekly failure\n- workflow:\n  - exact session timing can be assigned flexibly during the week\n  - actual workout details can be recorded in the database if needed\n  - weekly records are outcome records, not necessarily pre-scheduled sessions\n\n## Recurring Tasks\n\n### Boxing class\n- type: Recurrence Task\n- content: Boxing class\n- parent task: `#fighting`\n- period: Weekly\n- recurrence day: Thursday\n- start date: 2026-03-19\n- completion window: Each Thursday\n- state model: simple recur\n- state on creation: NA\n- state when completion window opens: Undone\n- state when marked complete: Done\n- state when completion window closes incomplete: Missing\n- calendar: fixed weekly event\n- fixed time: 6:00 pm\u20137:30 pm\n- location: Life Time Barclays Center\n"
+  },
+  {
+    "path": "Canvas/Personal/Fitness/Lifting/goals.md",
+    "section": "Canvas",
+    "title": "Lifting Goals",
+    "sections": [
+      {
+        "title": "Long Term Goals",
+        "content": [
+          "",
+          "### Fit",
+          "- type: Long Term Goal",
+          "- status: Active",
+          "- area: Personal / Fitness / Lifting",
+          "- links:",
+          "  - Tasks: `tasks.md`",
+          ""
+        ]
+      },
+      {
+        "title": "Short Term Goals",
+        "content": [
+          "",
+          "### Lift 94 lbs in bench press for groups",
+          "- type: Short Term Goal",
+          "- timeframe target: by mid April 2026",
+          "- status: Active",
+          "- area: Personal / Fitness / Lifting",
+          "- exercise focus: bench press",
+          "- linked task: `tasks.md#chest-day`",
+          "- completion effect: when achieved, mark `Chest starter` done",
+          "- notes:",
+          "  - This goal is part of the training logistics for `Chest starter`.",
+          "  - `for groups` means across multiple sets and reps rather than as a 1RM.",
+          "",
+          "### One clean pull up",
+          "- type: Short Term Goal",
+          "- timeframe target: by June 2026",
+          "- status: Active",
+          "- area: Personal / Fitness / Lifting",
+          "- linked task: `tasks.md#back-day`",
+          "- completion effect: may mark `Back starter` done when Holden confirms the goal is achieved",
+          "",
+          "### Visible abs",
+          "- type: Short Term Goal",
+          "- timeframe target: by June 2026",
+          "- status: Active",
+          "- area: Personal / Fitness / Lifting"
+        ]
+      }
+    ],
+    "raw": "# Lifting Goals\n\n## Long Term Goals\n\n### Fit\n- type: Long Term Goal\n- status: Active\n- area: Personal / Fitness / Lifting\n- links:\n  - Tasks: `tasks.md`\n\n## Short Term Goals\n\n### Lift 94 lbs in bench press for groups\n- type: Short Term Goal\n- timeframe target: by mid April 2026\n- status: Active\n- area: Personal / Fitness / Lifting\n- exercise focus: bench press\n- linked task: `tasks.md#chest-day`\n- completion effect: when achieved, mark `Chest starter` done\n- notes:\n  - This goal is part of the training logistics for `Chest starter`.\n  - `for groups` means across multiple sets and reps rather than as a 1RM.\n\n### One clean pull up\n- type: Short Term Goal\n- timeframe target: by June 2026\n- status: Active\n- area: Personal / Fitness / Lifting\n- linked task: `tasks.md#back-day`\n- completion effect: may mark `Back starter` done when Holden confirms the goal is achieved\n\n### Visible abs\n- type: Short Term Goal\n- timeframe target: by June 2026\n- status: Active\n- area: Personal / Fitness / Lifting\n"
+  },
+  {
+    "path": "Canvas/Personal/Fitness/Lifting/index.md",
+    "section": "Canvas",
+    "title": "Lifting",
+    "sections": [
+      {
+        "title": "Pointers",
+        "content": [
+          "",
+          "- Tasks: `tasks.md`",
+          "- Goals: `goals.md`",
+          "- Workout sheets:",
+          "  - `../../../../Database/Workout Plan/chest-day-2026-03-16.csv`",
+          "  - `../../../../Database/Workout Plan/back-day-2026-03-18.csv`",
+          ""
+        ]
+      },
+      {
+        "title": "Focus Areas",
+        "content": [
+          "",
+          "- Chest starter",
+          "- Chest Day",
+          "- Back starter",
+          "- Back Day"
+        ]
+      }
+    ],
+    "raw": "# Lifting\n\n## Pointers\n\n- Tasks: `tasks.md`\n- Goals: `goals.md`\n- Workout sheets:\n  - `../../../../Database/Workout Plan/chest-day-2026-03-16.csv`\n  - `../../../../Database/Workout Plan/back-day-2026-03-18.csv`\n\n## Focus Areas\n\n- Chest starter\n- Chest Day\n- Back starter\n- Back Day\n"
+  },
+  {
+    "path": "Canvas/Personal/Fitness/Lifting/tasks.md",
+    "section": "Canvas",
+    "title": "Lifting Tasks",
+    "sections": [
+      {
+        "title": "Big Tasks",
+        "content": [
+          "",
+          "### Chest starter",
+          "- type: Big Task",
+          "- content: Chest starter",
+          "- deadline: NA",
+          "- state: NA",
+          "- purpose: training block to help Holden reach the short term goal of lifting 94 lbs in bench press for groups by mid April 2026",
+          "- interpretation note: `for groups` means multiple sets and multiple reps, not a 1RM attempt",
+          "- completion rule: mark this big task Done when the short term goal `lift 94 lbs in bench press for groups` is achieved",
+          "- logistics:",
+          "  - first weekly workout is the classic `Chest Day` on Monday",
+          "  - each Monday should have a workout plan sheet and an actual workout record in the database",
+          "  - Holden may add a second task under this big task later as an additional workout besides Chest Day",
+          "- subtasks:",
+          "  - `#chest-day`",
+          ""
+        ]
+      },
+      {
+        "title": "Progressive Tasks",
+        "content": [
+          "",
+          "### Chest Day",
+          "- type: Progressive Task",
+          "- content: Chest Day",
+          "- parent task: `#chest-starter`",
+          "- role: first weekly workout in the Chest starter training logistics",
+          "- period: Weekly",
+          "- recurrence day: Monday",
+          "- start date: 2026-03-16",
+          "- completion window: Each Monday",
+          "- state model: progressive recurring",
+          "- primary state on creation: NA",
+          "- primary state when completion window opens: Undone",
+          "- primary state when marked complete: Done",
+          "- primary state when completion window closes incomplete: Missing",
+          "- special state: Evaluation",
+          "- evaluation rule:",
+          "  - plan counts as 100%",
+          "  - evaluation score is weighted by exercise importance",
+          "  - exercise priority: Bench Press > Dumbbell Press > Pec Deck Fly",
+          "  - default exercise weights for Chest Day evaluation:",
+          "    - Bench Press: 50%",
+          "    - Dumbbell Press: 30%",
+          "    - Pec Deck Fly: 20%",
+          "  - per-exercise score = actual completed reps / planned reps for that exercise",
+          "  - final score = weighted sum of the per-exercise scores",
+          "  - if planned weight is changed later, compare against the final plan for that day",
+          "  - score may be shown as a percentage",
+          "- workflow:",
+          "  - create a weekly workout plan sheet one week ahead",
+          "  - record the actual workout result in the database",
+          "  - plan future bench press and dumbbell press progression using a scientific progressive overload approach",
+          "- linked sheets:",
+          "  - plan: `../../../../Database/Workout Plan/chest-day-2026-03-16-plan.csv`",
+          "  - actual: `../../../../Database/Workout Plan/chest-day-2026-03-16-actual.csv`",
+          "",
+          "- linked sheets:",
+          "  - plan: `../../../../Database/Workout Plan/back-day-2026-03-18-plan.csv`",
+          "  - actual: `../../../../Database/Workout Plan/back-day-2026-03-18-actual.csv`",
+          "",
+          "### Back starter",
+          "- type: Big Task",
+          "- content: Back starter",
+          "- deadline: NA",
+          "- state: NA",
+          "- purpose: training block to help Holden reach the short term goal of one clean pull up by June 2026",
+          "- logistics:",
+          "  - weekly progressive workout every Wednesday",
+          "  - Holden may refine the exact workout structure later",
+          "- subtasks:",
+          "  - `#back-day`",
+          ""
+        ]
+      },
+      {
+        "title": "Progressive Tasks (continued)",
+        "content": [
+          "",
+          "### Back Day",
+          "- type: Progressive Task",
+          "- content: Back Day",
+          "- parent task: `#back-starter`",
+          "- role: weekly back training session supporting pull-up progress",
+          "- period: Weekly",
+          "- recurrence day: Wednesday",
+          "- start date: 2026-03-18",
+          "- completion window: Each Wednesday",
+          "- state model: progressive recurring",
+          "- primary state on creation: NA",
+          "- primary state when completion window opens: Undone",
+          "- primary state when marked complete: Done",
+          "- primary state when completion window closes incomplete: Missing",
+          "- special state: Evaluation",
+          "- evaluation rule:",
+          "  - plan counts as 100%",
+          "  - evaluation score is weighted by exercise importance",
+          "  - exercise priority for Back Day: Pull Up > Barbell Row",
+          "  - default exercise weights for Back Day evaluation:",
+          "    - Pull Up: 70%",
+          "    - Barbell Row: 30%",
+          "  - per-exercise score = actual completed reps / planned reps for that exercise",
+          "  - final score = weighted sum of the per-exercise scores",
+          "  - missing sets count as 0 reps",
+          "- workflow:",
+          "  - create a weekly workout plan sheet one week ahead when possible",
+          "  - record the actual workout result in the database",
+          "- linked sheets:",
+          "  - plan: `../../../../Database/Workout Plan/back-day-2026-03-18-plan.csv`",
+          "  - actual: `../../../../Database/Workout Plan/back-day-2026-03-18-actual.csv`"
+        ]
+      }
+    ],
+    "raw": "# Lifting Tasks\n\n## Big Tasks\n\n### Chest starter\n- type: Big Task\n- content: Chest starter\n- deadline: NA\n- state: NA\n- purpose: training block to help Holden reach the short term goal of lifting 94 lbs in bench press for groups by mid April 2026\n- interpretation note: `for groups` means multiple sets and multiple reps, not a 1RM attempt\n- completion rule: mark this big task Done when the short term goal `lift 94 lbs in bench press for groups` is achieved\n- logistics:\n  - first weekly workout is the classic `Chest Day` on Monday\n  - each Monday should have a workout plan sheet and an actual workout record in the database\n  - Holden may add a second task under this big task later as an additional workout besides Chest Day\n- subtasks:\n  - `#chest-day`\n\n## Progressive Tasks\n\n### Chest Day\n- type: Progressive Task\n- content: Chest Day\n- parent task: `#chest-starter`\n- role: first weekly workout in the Chest starter training logistics\n- period: Weekly\n- recurrence day: Monday\n- start date: 2026-03-16\n- completion window: Each Monday\n- state model: progressive recurring\n- primary state on creation: NA\n- primary state when completion window opens: Undone\n- primary state when marked complete: Done\n- primary state when completion window closes incomplete: Missing\n- special state: Evaluation\n- evaluation rule:\n  - plan counts as 100%\n  - evaluation score is weighted by exercise importance\n  - exercise priority: Bench Press > Dumbbell Press > Pec Deck Fly\n  - default exercise weights for Chest Day evaluation:\n    - Bench Press: 50%\n    - Dumbbell Press: 30%\n    - Pec Deck Fly: 20%\n  - per-exercise score = actual completed reps / planned reps for that exercise\n  - final score = weighted sum of the per-exercise scores\n  - if planned weight is changed later, compare against the final plan for that day\n  - score may be shown as a percentage\n- workflow:\n  - create a weekly workout plan sheet one week ahead\n  - record the actual workout result in the database\n  - plan future bench press and dumbbell press progression using a scientific progressive overload approach\n- linked sheets:\n  - plan: `../../../../Database/Workout Plan/chest-day-2026-03-16-plan.csv`\n  - actual: `../../../../Database/Workout Plan/chest-day-2026-03-16-actual.csv`\n\n- linked sheets:\n  - plan: `../../../../Database/Workout Plan/back-day-2026-03-18-plan.csv`\n  - actual: `../../../../Database/Workout Plan/back-day-2026-03-18-actual.csv`\n\n### Back starter\n- type: Big Task\n- content: Back starter\n- deadline: NA\n- state: NA\n- purpose: training block to help Holden reach the short term goal of one clean pull up by June 2026\n- logistics:\n  - weekly progressive workout every Wednesday\n  - Holden may refine the exact workout structure later\n- subtasks:\n  - `#back-day`\n\n## Progressive Tasks (continued)\n\n### Back Day\n- type: Progressive Task\n- content: Back Day\n- parent task: `#back-starter`\n- role: weekly back training session supporting pull-up progress\n- period: Weekly\n- recurrence day: Wednesday\n- start date: 2026-03-18\n- completion window: Each Wednesday\n- state model: progressive recurring\n- primary state on creation: NA\n- primary state when completion window opens: Undone\n- primary state when marked complete: Done\n- primary state when completion window closes incomplete: Missing\n- special state: Evaluation\n- evaluation rule:\n  - plan counts as 100%\n  - evaluation score is weighted by exercise importance\n  - exercise priority for Back Day: Pull Up > Barbell Row\n  - default exercise weights for Back Day evaluation:\n    - Pull Up: 70%\n    - Barbell Row: 30%\n  - per-exercise score = actual completed reps / planned reps for that exercise\n  - final score = weighted sum of the per-exercise scores\n  - missing sets count as 0 reps\n- workflow:\n  - create a weekly workout plan sheet one week ahead when possible\n  - record the actual workout result in the database\n- linked sheets:\n  - plan: `../../../../Database/Workout Plan/back-day-2026-03-18-plan.csv`\n  - actual: `../../../../Database/Workout Plan/back-day-2026-03-18-actual.csv`\n"
+  },
+  {
+    "path": "Canvas/Personal/Health/Base/goals.md",
+    "section": "Canvas",
+    "title": "Health Base Goals",
+    "sections": [
+      {
+        "title": "Long Term Goal",
+        "content": [
+          "",
+          "### Stay Healthy and Improve Facial Look",
+          "- type: Long Term Goal",
+          "- status: Active",
+          "- area: Personal / Health / Base",
+          "- links:",
+          "  - Tasks: `tasks.md`",
+          ""
+        ]
+      },
+      {
+        "title": "Short Term Goals",
+        "content": [
+          "",
+          "### Get up 80% of the time in March",
+          "- type: Short Term Goal",
+          "- timeframe: March 2026",
+          "- expected by: 2026-03-31",
+          "- success rule: counts only when Holden reports \"Get up\" before 8:00 am on a given day",
+          "- linked task: `tasks.md#1-get-up`",
+          "",
+          "### Double Skincare everyday in March",
+          "- type: Short Term Goal",
+          "- timeframe: March 2026",
+          "- expected by: 2026-03-31",
+          "- linked tasks:",
+          "  - `tasks.md#2-morning-skincare`",
+          "  - `tasks.md#3-night-skincare`",
+          "",
+          "### Stay Hydrated everyday in March",
+          "- type: Short Term Goal",
+          "- timeframe: March 2026",
+          "- expected by: 2026-03-31",
+          "- linked task: `tasks.md#4-drink-enough-water`",
+          "",
+          "### Trash food intake <= 2 meals until end of March",
+          "- type: Short Term Goal",
+          "- timeframe: March 2026",
+          "- expected by: 2026-03-31",
+          "- area: Personal / Health / Base"
+        ]
+      }
+    ],
+    "raw": "# Health Base Goals\n\n## Long Term Goal\n\n### Stay Healthy and Improve Facial Look\n- type: Long Term Goal\n- status: Active\n- area: Personal / Health / Base\n- links:\n  - Tasks: `tasks.md`\n\n## Short Term Goals\n\n### Get up 80% of the time in March\n- type: Short Term Goal\n- timeframe: March 2026\n- expected by: 2026-03-31\n- success rule: counts only when Holden reports \"Get up\" before 8:00 am on a given day\n- linked task: `tasks.md#1-get-up`\n\n### Double Skincare everyday in March\n- type: Short Term Goal\n- timeframe: March 2026\n- expected by: 2026-03-31\n- linked tasks:\n  - `tasks.md#2-morning-skincare`\n  - `tasks.md#3-night-skincare`\n\n### Stay Hydrated everyday in March\n- type: Short Term Goal\n- timeframe: March 2026\n- expected by: 2026-03-31\n- linked task: `tasks.md#4-drink-enough-water`\n\n### Trash food intake <= 2 meals until end of March\n- type: Short Term Goal\n- timeframe: March 2026\n- expected by: 2026-03-31\n- area: Personal / Health / Base\n"
+  },
+  {
+    "path": "Canvas/Personal/Health/Base/index.md",
+    "section": "Canvas",
+    "title": "Health / Base",
+    "sections": [
+      {
+        "title": "Purpose",
+        "content": [
+          "",
+          "Core health maintenance area under Personal \u2192 Health \u2192 Base.",
+          ""
+        ]
+      },
+      {
+        "title": "Pointers",
+        "content": [
+          "",
+          "- Tasks: `tasks.md`",
+          "- Goals: `goals.md`",
+          "- Canvas task model: `../../../tasks.md`",
+          "- Canvas goals hub: `../../../goals.md`"
+        ]
+      }
+    ],
+    "raw": "# Health / Base\n\n## Purpose\n\nCore health maintenance area under Personal \u2192 Health \u2192 Base.\n\n## Pointers\n\n- Tasks: `tasks.md`\n- Goals: `goals.md`\n- Canvas task model: `../../../tasks.md`\n- Canvas goals hub: `../../../goals.md`\n"
+  },
+  {
+    "path": "Canvas/Personal/Health/Base/tasks.md",
+    "section": "Canvas",
+    "title": "Health Base Tasks",
+    "sections": [
+      {
+        "title": "Recurring Tasks",
+        "content": [
+          "",
+          "All tasks below are recurrence tasks under Personal \u2192 Health \u2192 Base.",
+          "",
+          "### 1) Get up",
+          "- type: Recurrence Task",
+          "- content: Get up",
+          "- period: Daily",
+          "- start date: 2026-03-16",
+          "- completion window: 12:00 am to 8:00 am each day",
+          "- state model: custom recurrence rule",
+          "- reporting rule: Holden must report completion before 8:00 am for it to count",
+          "- state before the day starts: NA",
+          "- state from 12:00 am to 8:00 am if not yet marked: Undone",
+          "- state if marked before 8:00 am: Done",
+          "- state at or after 8:00 am if still not marked: Missing",
+          "- interpretation note: after 8:00 am without a report, the day is a failure",
+          "- calendar: none",
+          "",
+          "### 2) Morning Skincare",
+          "- type: Recurrence Task",
+          "- content: Morning Skincare",
+          "- period: Daily",
+          "- start date: 2026-03-16",
+          "- completion window: Each day",
+          "- state model: simple recur",
+          "- state on creation: NA",
+          "- state when completion window opens: Undone",
+          "- state when marked complete: Done",
+          "- state when completion window closes incomplete: Missing",
+          "- calendar: none",
+          "",
+          "### 3) Night Skincare",
+          "- type: Recurrence Task",
+          "- content: Night Skincare",
+          "- period: Daily",
+          "- start date: 2026-03-16",
+          "- completion window: Each day",
+          "- state model: simple recur",
+          "- state on creation: NA",
+          "- state when completion window opens: Undone",
+          "- state when marked complete: Done",
+          "- state when completion window closes incomplete: Missing",
+          "- calendar: none",
+          "",
+          "### 4) Drink Enough Water",
+          "- type: Recurrence Task",
+          "- content: Drink Enough Water",
+          "- period: Daily",
+          "- start date: 2026-03-16",
+          "- completion window: Each day",
+          "- state model: simple recur",
+          "- state on creation: NA",
+          "- state when completion window opens: Undone",
+          "- state when marked complete: Done",
+          "- state when completion window closes incomplete: Missing",
+          "- calendar: none"
+        ]
+      }
+    ],
+    "raw": "# Health Base Tasks\n\n## Recurring Tasks\n\nAll tasks below are recurrence tasks under Personal \u2192 Health \u2192 Base.\n\n### 1) Get up\n- type: Recurrence Task\n- content: Get up\n- period: Daily\n- start date: 2026-03-16\n- completion window: 12:00 am to 8:00 am each day\n- state model: custom recurrence rule\n- reporting rule: Holden must report completion before 8:00 am for it to count\n- state before the day starts: NA\n- state from 12:00 am to 8:00 am if not yet marked: Undone\n- state if marked before 8:00 am: Done\n- state at or after 8:00 am if still not marked: Missing\n- interpretation note: after 8:00 am without a report, the day is a failure\n- calendar: none\n\n### 2) Morning Skincare\n- type: Recurrence Task\n- content: Morning Skincare\n- period: Daily\n- start date: 2026-03-16\n- completion window: Each day\n- state model: simple recur\n- state on creation: NA\n- state when completion window opens: Undone\n- state when marked complete: Done\n- state when completion window closes incomplete: Missing\n- calendar: none\n\n### 3) Night Skincare\n- type: Recurrence Task\n- content: Night Skincare\n- period: Daily\n- start date: 2026-03-16\n- completion window: Each day\n- state model: simple recur\n- state on creation: NA\n- state when completion window opens: Undone\n- state when marked complete: Done\n- state when completion window closes incomplete: Missing\n- calendar: none\n\n### 4) Drink Enough Water\n- type: Recurrence Task\n- content: Drink Enough Water\n- period: Daily\n- start date: 2026-03-16\n- completion window: Each day\n- state model: simple recur\n- state on creation: NA\n- state when completion window opens: Undone\n- state when marked complete: Done\n- state when completion window closes incomplete: Missing\n- calendar: none\n"
+  },
+  {
+    "path": "Canvas/Personal/index.md",
+    "section": "Canvas",
+    "title": "Personal",
+    "sections": [
+      {
+        "title": "Sections",
+        "content": [
+          "",
+          "- Health",
+          "- Fitness",
+          "- Fashion"
+        ]
+      }
+    ],
+    "raw": "# Personal\n\n## Sections\n\n- Health\n- Fitness\n- Fashion\n"
+  },
+  {
+    "path": "Canvas/_System/link-registry.md",
+    "section": "Canvas",
+    "title": "Link Registry",
+    "sections": [
+      {
+        "title": "Suggested fields",
+        "content": [
+          "",
+          "- source path",
+          "- source type",
+          "- target path",
+          "- target type",
+          "- relationship",
+          "- notes",
+          ""
+        ]
+      },
+      {
+        "title": "Examples",
+        "content": [
+          "",
+          "- calendar event \u2192 canvas task",
+          "- canvas task \u2192 database sheet",
+          "- goal \u2192 supporting project folder",
+          ""
+        ]
+      },
+      {
+        "title": "Active Links",
+        "content": [
+          "",
+          "- source path: `Calendar/2026-03.md#python-documentation`",
+          "  source type: calendar event",
+          "  target path: `Canvas/Business/Job_Xenomorph/tasks.md#python-documentation`",
+          "  target type: individual task",
+          "  relationship: corresponds to",
+          "  notes: scheduled work block for python documentation",
+          "",
+          "- source path: `Calendar/2026-03.md#prepare-written-task`",
+          "  source type: calendar event",
+          "  target path: `Canvas/Life/Living/Driving/tasks.md#prepare-written-task`",
+          "  target type: individual task",
+          "  relationship: corresponds to",
+          "  notes: scheduled work block for preparing written task under Lerner Permit",
+          "",
+          "- source path: `Calendar/2026-03.md#website-building`",
+          "  source type: calendar event",
+          "  target path: `Canvas/Business/Openclaw/tasks.md#website-building`",
+          "  target type: individual task",
+          "  relationship: corresponds to",
+          "  notes: scheduled website building block under Pretty Product on 2026-03-16 from 7:00 pm to 8:00 pm",
+          "",
+          "- source path: `Calendar/2026-03.md#boxing-class`",
+          "  source type: calendar event",
+          "  target path: `Canvas/Personal/Fitness/Athleticism/tasks.md#boxing-class`",
+          "  target type: recurrence task",
+          "  relationship: corresponds to",
+          "  notes: fixed weekly Thursday boxing class at Life Time Barclays Center from 6:00 pm to 7:30 pm",
+          "",
+          "- source path: `Canvas/Personal/Fitness/Lifting/tasks.md#chest-day`",
+          "  source type: progressive task",
+          "  target path: `Database/History/chest-day-2026-03-16.md`",
+          "  target type: evaluation record",
+          "  relationship: evaluated by",
+          "  notes: 2026-03-16 Chest Day marked Done with weighted evaluation score 89.5%",
+          "",
+          "- source path: `Canvas/Personal/Fitness/Lifting/tasks.md#back-day`",
+          "  source type: progressive task",
+          "  target path: `Database/History/back-day-2026-03-18.md`",
+          "  target type: evaluation record",
+          "  relationship: evaluated by",
+          "  notes: 2026-03-18 Back Day marked Done with weighted evaluation score 86.7%",
+          "",
+          "- source path: `Calendar/2026-03.md#chest-day`",
+          "  source type: calendar event",
+          "  target path: `Canvas/Personal/Fitness/Lifting/tasks.md#chest-day`",
+          "  target type: progressive task",
+          "  relationship: corresponds to",
+          "  notes: scheduled Chest Day workout block on 2026-03-16 from 3:00 pm to 4:00 pm",
+          "",
+          "- source path: `Calendar/2026-03.md#prepare-written-task`",
+          "  source type: calendar event",
+          "  target path: `Canvas/Life/Living/Driving/tasks.md#prepare-written-task-2026-03-17`",
+          "  target type: individual task",
+          "  relationship: corresponds to",
+          "  notes: repeated prepare written task scheduled for 2026-03-17 with time TBD",
+          "",
+          "- source path: `Calendar/2026-03.md#get-deposit-checks-at-citibank`",
+          "  source type: calendar event",
+          "  target path: `Canvas/Life/Errands/tasks.md#get-deposit-checks-at-citibank`",
+          "  target type: individual task",
+          "  relationship: corresponds to",
+          "  notes: Citibank errand scheduled for tomorrow with time TBD",
+          "",
+          "- source path: `Calendar/2026-03.md#lease-signing--new-apartment`",
+          "  source type: calendar event",
+          "  target path: `Canvas/Life/Living/Household/tasks.md#lease-signing--new-apartment`",
+          "  target type: individual task",
+          "  relationship: corresponds to",
+          "  notes: lease signing for new apartment",
+          "",
+          "- source path: `Canvas/Personal/Fitness/Lifting/tasks.md#chest-day`",
+          "  source type: progressive task",
+          "  target path: `Database/Workout Plan/chest-day-2026-03-16.csv`",
+          "  target type: workout sheet",
+          "  relationship: uses",
+          "  notes: weekly Chest Day sheet starting 2026-03-16"
+        ]
+      }
+    ],
+    "raw": "# Link Registry\n\nUse this file to track explicit connections across the Holden workspace.\n\n## Suggested fields\n\n- source path\n- source type\n- target path\n- target type\n- relationship\n- notes\n\n## Examples\n\n- calendar event \u2192 canvas task\n- canvas task \u2192 database sheet\n- goal \u2192 supporting project folder\n\n## Active Links\n\n- source path: `Calendar/2026-03.md#python-documentation`\n  source type: calendar event\n  target path: `Canvas/Business/Job_Xenomorph/tasks.md#python-documentation`\n  target type: individual task\n  relationship: corresponds to\n  notes: scheduled work block for python documentation\n\n- source path: `Calendar/2026-03.md#prepare-written-task`\n  source type: calendar event\n  target path: `Canvas/Life/Living/Driving/tasks.md#prepare-written-task`\n  target type: individual task\n  relationship: corresponds to\n  notes: scheduled work block for preparing written task under Lerner Permit\n\n- source path: `Calendar/2026-03.md#website-building`\n  source type: calendar event\n  target path: `Canvas/Business/Openclaw/tasks.md#website-building`\n  target type: individual task\n  relationship: corresponds to\n  notes: scheduled website building block under Pretty Product on 2026-03-16 from 7:00 pm to 8:00 pm\n\n- source path: `Calendar/2026-03.md#boxing-class`\n  source type: calendar event\n  target path: `Canvas/Personal/Fitness/Athleticism/tasks.md#boxing-class`\n  target type: recurrence task\n  relationship: corresponds to\n  notes: fixed weekly Thursday boxing class at Life Time Barclays Center from 6:00 pm to 7:30 pm\n\n- source path: `Canvas/Personal/Fitness/Lifting/tasks.md#chest-day`\n  source type: progressive task\n  target path: `Database/History/chest-day-2026-03-16.md`\n  target type: evaluation record\n  relationship: evaluated by\n  notes: 2026-03-16 Chest Day marked Done with weighted evaluation score 89.5%\n\n- source path: `Canvas/Personal/Fitness/Lifting/tasks.md#back-day`\n  source type: progressive task\n  target path: `Database/History/back-day-2026-03-18.md`\n  target type: evaluation record\n  relationship: evaluated by\n  notes: 2026-03-18 Back Day marked Done with weighted evaluation score 86.7%\n\n- source path: `Calendar/2026-03.md#chest-day`\n  source type: calendar event\n  target path: `Canvas/Personal/Fitness/Lifting/tasks.md#chest-day`\n  target type: progressive task\n  relationship: corresponds to\n  notes: scheduled Chest Day workout block on 2026-03-16 from 3:00 pm to 4:00 pm\n\n- source path: `Calendar/2026-03.md#prepare-written-task`\n  source type: calendar event\n  target path: `Canvas/Life/Living/Driving/tasks.md#prepare-written-task-2026-03-17`\n  target type: individual task\n  relationship: corresponds to\n  notes: repeated prepare written task scheduled for 2026-03-17 with time TBD\n\n- source path: `Calendar/2026-03.md#get-deposit-checks-at-citibank`\n  source type: calendar event\n  target path: `Canvas/Life/Errands/tasks.md#get-deposit-checks-at-citibank`\n  target type: individual task\n  relationship: corresponds to\n  notes: Citibank errand scheduled for tomorrow with time TBD\n\n- source path: `Calendar/2026-03.md#lease-signing--new-apartment`\n  source type: calendar event\n  target path: `Canvas/Life/Living/Household/tasks.md#lease-signing--new-apartment`\n  target type: individual task\n  relationship: corresponds to\n  notes: lease signing for new apartment\n\n- source path: `Canvas/Personal/Fitness/Lifting/tasks.md#chest-day`\n  source type: progressive task\n  target path: `Database/Workout Plan/chest-day-2026-03-16.csv`\n  target type: workout sheet\n  relationship: uses\n  notes: weekly Chest Day sheet starting 2026-03-16\n"
+  },
+  {
+    "path": "Canvas/dashboard.md",
+    "section": "Canvas",
+    "title": "Dashboard",
+    "sections": [
+      {
+        "title": "Pointers",
+        "content": [
+          "",
+          "- Goals \u2192 `goals.md`",
+          "- Tasks \u2192 `tasks.md`",
+          "- Schedule \u2192 `schedule.md`",
+          "- Calendar \u2192 `../Calendar/index.md`",
+          "- Database \u2192 `../Database/index.md`",
+          ""
+        ]
+      },
+      {
+        "title": "Status",
+        "content": [
+          "",
+          "- Populate with active priorities, current deadlines, and important links."
+        ]
+      }
+    ],
+    "raw": "# Dashboard\n\nCentral overview for Holden.\n\n## Pointers\n\n- Goals \u2192 `goals.md`\n- Tasks \u2192 `tasks.md`\n- Schedule \u2192 `schedule.md`\n- Calendar \u2192 `../Calendar/index.md`\n- Database \u2192 `../Database/index.md`\n\n## Status\n\n- Populate with active priorities, current deadlines, and important links.\n"
+  },
+  {
+    "path": "Canvas/goals.md",
+    "section": "Canvas",
+    "title": "Goals",
+    "sections": [
+      {
+        "title": "Long Term Goals",
+        "content": [
+          "",
+          "### Stay Healthy and Improve Facial Look",
+          "- short term goals:",
+          "  - Get up 80% of the time in March",
+          "  - Double Skincare everyday in March",
+          "  - Stay Hydrated everyday in March",
+          "  - Trash food intake <= 2 meals until end of March",
+          "",
+          "### Fit",
+          "- short term goals:",
+          "  - Lift 94 lbs in bench press for groups \u2014 by mid April",
+          "  - One clean pull up \u2014 by June",
+          "  - Visible abs \u2014 by June",
+          "  - Body fat under 20 \u2014 by mid April",
+          "  - Body fat under 18 \u2014 by the end of May",
+          "",
+          "### AI Agent Business",
+          "- short term goals:",
+          "  - Monetize it by the end of March",
+          "  - Connect with 10 people \u2014 by mid April",
+          "  - Release shovel business \u2014 by the end of April",
+          "",
+          "### Launch a Quant Job",
+          "- short term goals:",
+          "  - Recover knowledge: math, stats, and ML \u2014 by the end of April",
+          "  - Connect with 10 quants \u2014 by the end of April",
+          "",
+          "### Get My Shit Together",
+          "- short term goals:",
+          "  - Get driver\u2019s license \u2014 by mid April",
+          "  - Dating 2 girls \u2014 by the end of April",
+          "  - Make 5 new friends \u2014 by the end of April",
+          "  - Have a solid plan for future status \u2014 by the end of April",
+          ""
+        ]
+      },
+      {
+        "title": "Short Term Goals",
+        "content": [
+          "",
+          "Each long term goal can have multiple short term goals that change over time.",
+          ""
+        ]
+      },
+      {
+        "title": "Linking Rule",
+        "content": [
+          "",
+          "Each goal should point to relevant tasks, schedules, calendar events, or database records."
+        ]
+      }
+    ],
+    "raw": "# Goals\n\n## Long Term Goals\n\n### Stay Healthy and Improve Facial Look\n- short term goals:\n  - Get up 80% of the time in March\n  - Double Skincare everyday in March\n  - Stay Hydrated everyday in March\n  - Trash food intake <= 2 meals until end of March\n\n### Fit\n- short term goals:\n  - Lift 94 lbs in bench press for groups \u2014 by mid April\n  - One clean pull up \u2014 by June\n  - Visible abs \u2014 by June\n  - Body fat under 20 \u2014 by mid April\n  - Body fat under 18 \u2014 by the end of May\n\n### AI Agent Business\n- short term goals:\n  - Monetize it by the end of March\n  - Connect with 10 people \u2014 by mid April\n  - Release shovel business \u2014 by the end of April\n\n### Launch a Quant Job\n- short term goals:\n  - Recover knowledge: math, stats, and ML \u2014 by the end of April\n  - Connect with 10 quants \u2014 by the end of April\n\n### Get My Shit Together\n- short term goals:\n  - Get driver\u2019s license \u2014 by mid April\n  - Dating 2 girls \u2014 by the end of April\n  - Make 5 new friends \u2014 by the end of April\n  - Have a solid plan for future status \u2014 by the end of April\n\n## Short Term Goals\n\nEach long term goal can have multiple short term goals that change over time.\n\n## Linking Rule\n\nEach goal should point to relevant tasks, schedules, calendar events, or database records.\n"
+  },
+  {
+    "path": "Canvas/schedule.md",
+    "section": "Canvas",
+    "title": "Schedule",
+    "sections": [
+      {
+        "title": "Linking Rule",
+        "content": [
+          "",
+          "Entries here should point to:",
+          "- related tasks in `tasks.md` or program files",
+          "- related events in `../Calendar/index.md`",
+          "- supporting records in `../Database/index.md`"
+        ]
+      }
+    ],
+    "raw": "# Schedule\n\nSchedule is the planning layer inside Canvas.\n\n## Linking Rule\n\nEntries here should point to:\n- related tasks in `tasks.md` or program files\n- related events in `../Calendar/index.md`\n- supporting records in `../Database/index.md`\n"
+  },
+  {
+    "path": "Canvas/tasks.md",
+    "section": "Canvas",
+    "title": "Tasks",
+    "sections": [
+      {
+        "title": "Task Model",
+        "content": [
+          "",
+          "Every task should include:",
+          "- content",
+          "- deadline",
+          "- state",
+          "- links/pointers when relevant",
+          ""
+        ]
+      },
+      {
+        "title": "States",
+        "content": [
+          "",
+          "- NA",
+          "- Undone",
+          "- Done",
+          "- In Progress",
+          "- Missing",
+          ""
+        ]
+      },
+      {
+        "title": "Special States",
+        "content": [
+          "",
+          "Examples:",
+          "- In time / Late",
+          "- Score",
+          "- Evaluation metric",
+          "- Progress percentage",
+          ""
+        ]
+      },
+      {
+        "title": "Task Types",
+        "content": [
+          "",
+          "### Big Task",
+          "Complicated task with structure and subtasks.",
+          "State starts as `NA`, becomes `In Progress` when any subtask is done, and becomes `Done` only when explicitly announced.",
+          "",
+          "### Individual Task",
+          "Single one-off task.",
+          "State starts as `Undone`, becomes `Done` when completed, `Missing` when specifically reported missing.",
+          "",
+          "### Recurrence Task",
+          "Repeating series of individual tasks.",
+          "State starts as `NA`, becomes `Undone` when the completion window opens, `Done` when marked done, `Missing` when the completion window closes.",
+          "",
+          "### Progressive Task",
+          "Series of individual tasks about the same thing with changing content over time.",
+          "May also use period and completion window concepts.",
+          ""
+        ]
+      },
+      {
+        "title": "Timing Concepts",
+        "content": [
+          "",
+          "- period: e.g. daily, weekly",
+          "- completion window: valid interval for a given occurrence"
+        ]
+      }
+    ],
+    "raw": "# Tasks\n\n## Task Model\n\nEvery task should include:\n- content\n- deadline\n- state\n- links/pointers when relevant\n\n## States\n\n- NA\n- Undone\n- Done\n- In Progress\n- Missing\n\n## Special States\n\nExamples:\n- In time / Late\n- Score\n- Evaluation metric\n- Progress percentage\n\n## Task Types\n\n### Big Task\nComplicated task with structure and subtasks.\nState starts as `NA`, becomes `In Progress` when any subtask is done, and becomes `Done` only when explicitly announced.\n\n### Individual Task\nSingle one-off task.\nState starts as `Undone`, becomes `Done` when completed, `Missing` when specifically reported missing.\n\n### Recurrence Task\nRepeating series of individual tasks.\nState starts as `NA`, becomes `Undone` when the completion window opens, `Done` when marked done, `Missing` when the completion window closes.\n\n### Progressive Task\nSeries of individual tasks about the same thing with changing content over time.\nMay also use period and completion window concepts.\n\n## Timing Concepts\n\n- period: e.g. daily, weekly\n- completion window: valid interval for a given occurrence\n"
+  },
+  {
+    "path": "Database/History/2026-03-16.md",
+    "section": "Database",
+    "title": "2026-03-16 History",
+    "sections": [
+      {
+        "title": "Completed Tasks",
+        "content": [
+          "",
+          "- Python documentation \u2014 Done"
+        ]
+      }
+    ],
+    "raw": "# 2026-03-16 History\n\n## Completed Tasks\n\n- Python documentation \u2014 Done\n"
+  },
+  {
+    "path": "Database/History/back-day-2026-03-18.md",
+    "section": "Database",
+    "title": "Back Day \u2014 2026-03-18",
+    "sections": [
+      {
+        "title": "States",
+        "content": [
+          "",
+          "- state: Done",
+          "- evaluation: 86.7%",
+          ""
+        ]
+      },
+      {
+        "title": "Evaluation Rule Used",
+        "content": [
+          "",
+          "- Plan = 100%",
+          "- Exercises are weighted by importance:",
+          "  - Pull Up: 70% (primary goal exercise)",
+          "  - Barbell Row: 30% (secondary accessory)",
+          "- Per-exercise score = actual completed reps / planned reps for that exercise",
+          "- Final score = weighted sum of the per-exercise scores",
+          ""
+        ]
+      },
+      {
+        "title": "Rep Totals",
+        "content": [
+          "",
+          "### Pull Up",
+          "- Planned reps: 100 (10 sets \u00d7 10 reps)",
+          "- Actual reps: 81 (10+10+10+10+10+8+8+8+7+0)",
+          "- Set 10: Missing (0 reps counted)",
+          "- Score: 81 / 100 = 81%",
+          "",
+          "### Barbell Row",
+          "- Planned reps: 40 (5 sets \u00d7 8 reps)",
+          "- Actual reps: 40 (5 sets \u00d7 8 reps)",
+          "- Score: 40 / 40 = 100%",
+          ""
+        ]
+      },
+      {
+        "title": "Result",
+        "content": [
+          "",
+          "- 81% \u00d7 0.70 + 100% \u00d7 0.30 = 86.7%"
+        ]
+      }
+    ],
+    "raw": "# Back Day \u2014 2026-03-18\n\n## States\n\n- state: Done\n- evaluation: 86.7%\n\n## Evaluation Rule Used\n\n- Plan = 100%\n- Exercises are weighted by importance:\n  - Pull Up: 70% (primary goal exercise)\n  - Barbell Row: 30% (secondary accessory)\n- Per-exercise score = actual completed reps / planned reps for that exercise\n- Final score = weighted sum of the per-exercise scores\n\n## Rep Totals\n\n### Pull Up\n- Planned reps: 100 (10 sets \u00d7 10 reps)\n- Actual reps: 81 (10+10+10+10+10+8+8+8+7+0)\n- Set 10: Missing (0 reps counted)\n- Score: 81 / 100 = 81%\n\n### Barbell Row\n- Planned reps: 40 (5 sets \u00d7 8 reps)\n- Actual reps: 40 (5 sets \u00d7 8 reps)\n- Score: 40 / 40 = 100%\n\n## Result\n\n- 81% \u00d7 0.70 + 100% \u00d7 0.30 = 86.7%\n"
+  },
+  {
+    "path": "Database/History/chest-day-2026-03-16.md",
+    "section": "Database",
+    "title": "Chest Day \u2014 2026-03-16",
+    "sections": [
+      {
+        "title": "States",
+        "content": [
+          "",
+          "- state: Done",
+          "- evaluation: 89.5%",
+          ""
+        ]
+      },
+      {
+        "title": "Evaluation Rule Used",
+        "content": [
+          "",
+          "- Plan = 100%",
+          "- Exercises are weighted by importance:",
+          "  - Bench Press: 50%",
+          "  - Dumbbell Press: 30%",
+          "  - Pec Deck Fly: 20%",
+          "- Per-exercise score = actual completed reps / planned reps for that exercise",
+          "- Final score = weighted sum of the per-exercise scores",
+          ""
+        ]
+      },
+      {
+        "title": "Rep Totals",
+        "content": [
+          "",
+          "- Planned reps:",
+          "  - Bench Press: 30",
+          "  - Dumbbell Press: 50",
+          "  - Pec Deck Fly: 24",
+          "",
+          "- Actual reps:",
+          "  - Bench Press: 30",
+          "  - Dumbbell Press: 40",
+          "  - Pec Deck Fly: 21",
+          ""
+        ]
+      },
+      {
+        "title": "Per-Exercise Scores",
+        "content": [
+          "",
+          "- Bench Press: 30 / 30 = 100%",
+          "- Dumbbell Press: 40 / 50 = 80%",
+          "- Pec Deck Fly: 21 / 24 = 87.5%",
+          ""
+        ]
+      },
+      {
+        "title": "Result",
+        "content": [
+          "",
+          "- 100% \u00d7 0.50 + 80% \u00d7 0.30 + 87.5% \u00d7 0.20 = 89.5%"
+        ]
+      }
+    ],
+    "raw": "# Chest Day \u2014 2026-03-16\n\n## States\n\n- state: Done\n- evaluation: 89.5%\n\n## Evaluation Rule Used\n\n- Plan = 100%\n- Exercises are weighted by importance:\n  - Bench Press: 50%\n  - Dumbbell Press: 30%\n  - Pec Deck Fly: 20%\n- Per-exercise score = actual completed reps / planned reps for that exercise\n- Final score = weighted sum of the per-exercise scores\n\n## Rep Totals\n\n- Planned reps:\n  - Bench Press: 30\n  - Dumbbell Press: 50\n  - Pec Deck Fly: 24\n\n- Actual reps:\n  - Bench Press: 30\n  - Dumbbell Press: 40\n  - Pec Deck Fly: 21\n\n## Per-Exercise Scores\n\n- Bench Press: 30 / 30 = 100%\n- Dumbbell Press: 40 / 50 = 80%\n- Pec Deck Fly: 21 / 24 = 87.5%\n\n## Result\n\n- 100% \u00d7 0.50 + 80% \u00d7 0.30 + 87.5% \u00d7 0.20 = 89.5%\n"
+  },
+  {
+    "path": "Database/History/health-base-history.md",
+    "section": "Database",
+    "title": "Health Base History",
+    "sections": [
+      {
+        "title": "Tracking Start",
+        "content": [
+          "",
+          "- Tracking begins: 2026-03-16",
+          ""
+        ]
+      },
+      {
+        "title": "Tasks Covered",
+        "content": [
+          "",
+          "- Get up",
+          "- Morning Skincare",
+          "- Night Skincare",
+          "- Drink Enough Water",
+          ""
+        ]
+      },
+      {
+        "title": "Daily Log",
+        "content": [
+          "",
+          "### 2026-03-16",
+          "- Get up: Done",
+          "  - reported at: before 8:00 am",
+          "- Morning Skincare: Done",
+          "  - reported at: 12:20 pm",
+          "- Drink Enough Water: Done",
+          "  - reported at: 4:26 pm",
+          "- Night Skincare: Done",
+          "  - reported at: 12:17 am on 2026-03-17",
+          "",
+          "### 2026-03-17",
+          "- Get up: Missing",
+          "  - reported at: 8:01 am",
+          "  - note: after the 8:00 am cutoff, so it does not count",
+          "- Morning Skincare: Done",
+          "  - reported at: 1:45 pm",
+          "- Drink Enough Water: Done",
+          "  - reported at: before midnight",
+          "- Night Skincare: Done",
+          "  - reported at: before midnight",
+          "",
+          "### 2026-03-18",
+          "- Get up: Done",
+          "  - reported at: before 8:00 am",
+          "- Morning Skincare: Done",
+          "  - reported at: during the day",
+          "- Drink Enough Water: Done",
+          "  - reported at: during the day",
+          "- Night Skincare: Done",
+          "  - reported at: before midnight",
+          "",
+          "### 2026-03-19",
+          "- Get up: Done",
+          "  - reported at: before 8:00 am",
+          "- Morning Skincare: Done",
+          "  - reported at: during the day",
+          "- Drink Enough Water: Done",
+          "  - reported at: during the day",
+          "- Night Skincare: Done",
+          "  - reported at: before midnight",
+          ""
+        ]
+      },
+      {
+        "title": "Notes",
+        "content": [
+          "",
+          "- No calendar events created for these tasks.",
+          "- Daily completion states can be logged here over time.",
+          "- Special rule for `Get up`: it only counts as Done if Holden reports it before 8:00 am that day. Otherwise the daily occurrence becomes Missing after 8:00 am."
+        ]
+      }
+    ],
+    "raw": "# Health Base History\n\nTask history log for Personal / Health / Base recurring tasks.\n\n## Tracking Start\n\n- Tracking begins: 2026-03-16\n\n## Tasks Covered\n\n- Get up\n- Morning Skincare\n- Night Skincare\n- Drink Enough Water\n\n## Daily Log\n\n### 2026-03-16\n- Get up: Done\n  - reported at: before 8:00 am\n- Morning Skincare: Done\n  - reported at: 12:20 pm\n- Drink Enough Water: Done\n  - reported at: 4:26 pm\n- Night Skincare: Done\n  - reported at: 12:17 am on 2026-03-17\n\n### 2026-03-17\n- Get up: Missing\n  - reported at: 8:01 am\n  - note: after the 8:00 am cutoff, so it does not count\n- Morning Skincare: Done\n  - reported at: 1:45 pm\n- Drink Enough Water: Done\n  - reported at: before midnight\n- Night Skincare: Done\n  - reported at: before midnight\n\n### 2026-03-18\n- Get up: Done\n  - reported at: before 8:00 am\n- Morning Skincare: Done\n  - reported at: during the day\n- Drink Enough Water: Done\n  - reported at: during the day\n- Night Skincare: Done\n  - reported at: before midnight\n\n### 2026-03-19\n- Get up: Done\n  - reported at: before 8:00 am\n- Morning Skincare: Done\n  - reported at: during the day\n- Drink Enough Water: Done\n  - reported at: during the day\n- Night Skincare: Done\n  - reported at: before midnight\n\n## Notes\n\n- No calendar events created for these tasks.\n- Daily completion states can be logged here over time.\n- Special rule for `Get up`: it only counts as Done if Holden reports it before 8:00 am that day. Otherwise the daily occurrence becomes Missing after 8:00 am.\n"
+  },
+  {
+    "path": "Database/Workout Plan/README.md",
+    "section": "Database",
+    "title": "Workout Plan Database",
+    "sections": [
+      {
+        "title": "Chest Day Sheet Rule",
+        "content": [
+          "",
+          "- Create new sheet/csv/dataframe files for each Chest Day one week ahead.",
+          "- Each Monday should have two separate records:",
+          "  - a workout plan sheet",
+          "  - an actual workout result sheet",
+          "- Current template columns:",
+          "  - Exercise",
+          "  - Set",
+          "  - Rep",
+          "  - Weight",
+          "- Set is indexed within each exercise and refreshes per exercise.",
+          "- One set equals one row.",
+          ""
+        ]
+      },
+      {
+        "title": "Training Context",
+        "content": [
+          "",
+          "- `Chest starter` is a big task supporting the short term goal of lifting 94 lbs in bench press for groups by mid April 2026.",
+          "- Here, `for groups` means training/performance across multiple sets and reps rather than a one-rep max.",
+          "- `Chest Day` is the first weekly workout for this training block.",
+          "- Holden may add another workout task later under the same big task.",
+          "- Future bench press and dumbbell press plans should use a scientific progressive overload approach to guide weight and rep changes over time.",
+          ""
+        ]
+      },
+      {
+        "title": "Existing Sheets",
+        "content": [
+          "",
+          "- `chest-day-2026-03-16-plan.csv`",
+          "- `chest-day-2026-03-16-actual.csv`",
+          "- `back-day-2026-03-18.csv`"
+        ]
+      }
+    ],
+    "raw": "# Workout Plan Database\n\n## Chest Day Sheet Rule\n\n- Create new sheet/csv/dataframe files for each Chest Day one week ahead.\n- Each Monday should have two separate records:\n  - a workout plan sheet\n  - an actual workout result sheet\n- Current template columns:\n  - Exercise\n  - Set\n  - Rep\n  - Weight\n- Set is indexed within each exercise and refreshes per exercise.\n- One set equals one row.\n\n## Training Context\n\n- `Chest starter` is a big task supporting the short term goal of lifting 94 lbs in bench press for groups by mid April 2026.\n- Here, `for groups` means training/performance across multiple sets and reps rather than a one-rep max.\n- `Chest Day` is the first weekly workout for this training block.\n- Holden may add another workout task later under the same big task.\n- Future bench press and dumbbell press plans should use a scientific progressive overload approach to guide weight and rep changes over time.\n\n## Existing Sheets\n\n- `chest-day-2026-03-16-plan.csv`\n- `chest-day-2026-03-16-actual.csv`\n- `back-day-2026-03-18.csv`\n"
+  },
+  {
+    "path": "Database/index.md",
+    "section": "Database",
+    "title": "Database",
+    "sections": [
+      {
+        "title": "Individual Databases",
+        "content": [
+          "",
+          "- Budget Expense \u2192 `Budget Expense/`",
+          "- Workout Plan \u2192 `Workout Plan/`",
+          "- Life \u2192 `Life/`",
+          "- Career \u2192 `Career/`",
+          "- History \u2192 `History/`",
+          "- Film \u2192 `Film/`",
+          ""
+        ]
+      },
+      {
+        "title": "Notes",
+        "content": [
+          "",
+          "- All personal data are stored here.",
+          "- History of tasks should be logged under `History/`.",
+          "- Canvas tasks should point here when they rely on stored records or sheets."
+        ]
+      }
+    ],
+    "raw": "# Database\n\nDatabase stores actual data, sheets, logs, plans, and historical data.\n\n## Individual Databases\n\n- Budget Expense \u2192 `Budget Expense/`\n- Workout Plan \u2192 `Workout Plan/`\n- Life \u2192 `Life/`\n- Career \u2192 `Career/`\n- History \u2192 `History/`\n- Film \u2192 `Film/`\n\n## Notes\n\n- All personal data are stored here.\n- History of tasks should be logged under `History/`.\n- Canvas tasks should point here when they rely on stored records or sheets.\n"
+  }
+]

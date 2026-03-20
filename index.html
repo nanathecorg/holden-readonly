@@ -8,48 +8,33 @@
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 </head>
 <body>
-  <div class="app-shell">
-    <aside class="sidebar">
-      <div class="brand">
-        <div class="eyebrow">Read only</div>
-        <h1>Holden</h1>
-        <p class="muted">A cleaner web app view of the workspace.</p>
-      </div>
-
-      <nav class="main-nav">
-        <button class="main-nav-btn active" data-view="dashboard">Dashboard</button>
-        <button class="main-nav-btn" data-view="programs">Programs</button>
-        <button class="main-nav-btn" data-view="canvas">Canvas</button>
-        <button class="main-nav-btn" data-view="calendar">Calendar</button>
-        <button class="main-nav-btn" data-view="tasks">Tasks</button>
-        <button class="main-nav-btn" data-view="docs">All docs</button>
-      </nav>
-
-      <div class="sidebar-section">
-        <input id="search" type="search" placeholder="Search docs..." />
-      </div>
-
-      <div class="sidebar-section">
-        <h3>Files</h3>
-        <nav id="docNav" class="doc-nav"></nav>
-      </div>
-    </aside>
-
-    <main class="main">
-      <header class="topbar">
-        <div>
-          <div id="crumb" class="crumb">Holden</div>
-          <h2 id="title">Dashboard</h2>
-        </div>
-      </header>
-
-      <section id="dashboardView" class="view active"></section>
-      <section id="collectionView" class="view hidden"></section>
-      <section id="docView" class="view hidden">
-        <article id="content" class="content"></article>
-      </section>
-    </main>
-  </div>
-  <script src="./app.js"></script>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="eyebrow">Read only</div>
+      <h1>Holden</h1>
+      <p class="muted">Assistant workspace viewer</p>
+    </div>
+    <nav class="topnav">
+      <button class="navbtn active" data-kind="home">Home</button>
+      <button class="navbtn" data-kind="programs">Programs</button>
+      <button class="navbtn" data-kind="canvas">Canvas</button>
+      <button class="navbtn" data-kind="calendar">Calendar</button>
+      <button class="navbtn" data-kind="tasks">Tasks</button>
+    </nav>
+    <div class="pane">
+      <div id="subnavTitle" class="pane-title">Sections</div>
+      <div id="subnav" class="subnav"></div>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="header">
+      <div id="crumb" class="crumb">Holden</div>
+      <h2 id="title">Home</h2>
+    </header>
+    <section id="view" class="view"></section>
+  </main>
+</div>
+<script src="./app.js"></script>
 </body>
 </html>
